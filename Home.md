@@ -1,1 +1,1 @@
-Welcome to the CIVICS.com GitHub Resources wiki!
+Welcome to the CIVICS.com GitHub Resources Repository wiki!
