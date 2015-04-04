@@ -1,6 +1,7 @@
 The below short paper was presented at the Oxford Internet Institute Friday 5 March 2004 as part of the event: [Issues in Online Personalisation](http://www.oii.ox.ac.uk/events/?id=302).
 
 -------
+/start/
 
 ## Position Paper for Conference on ICT Personalization
 ### The "Person" in Personalization.
