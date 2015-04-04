@@ -45,4 +45,4 @@ Federated Models for Better Sharing of Personalization Across Boundaries;
 
 -------------
 
-Many thanks to Keller for [digging this out of archives](https://github.com/HumanDynamics/FreeLaw/issues/17) at Oxford!  
+Many thanks to Keller Schollfor [digging this out of archives](https://github.com/HumanDynamics/FreeLaw/issues/17) at Oxford!  
