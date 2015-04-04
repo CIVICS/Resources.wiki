@@ -42,3 +42,7 @@ Federated Models for Better Sharing of Personalization Across Boundaries;
 ** Legal and Policy Overlays Reflecting the Diplomat/Embassy Model Rather Than Other Metaphors.
 
 /end/
+
+-------------
+
+Many thanks to Keller for [digging this out of archives](https://github.com/HumanDynamics/FreeLaw/issues/17) at Oxford!  
