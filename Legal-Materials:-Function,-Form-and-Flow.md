@@ -7,8 +7,11 @@
 
 ## Format/Form
 
-* The Google Material Design Spec
-* Cards as a Display Form and Structured Data Format
+* The Google Material Design Spec: http://www.google.com/design/spec
+* Cards as a Display Form and Structured Data Format: http://www.google.com/design/spec/components/cards.html#cards-usage
+* Example Cards: Twitter, Google Glass, Android... 
+* Cards Comprising Innovations and Disclosures in FirstToDisclose: https://firsttodisclose.herokuapp.com/innovations 
+* Contracts Composed of Cards: MITRE Project
 
 ## Content/Clauses
 
