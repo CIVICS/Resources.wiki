@@ -23,3 +23,14 @@ Although only two states--Louisiana40 and Delaware41--enacted legislation in 201
 Bills have already been introduced on this issue in Colorado,42 Connecticut,43 Florida,44 Hawaii,45 Indiana,46 Kentucky,47 Massachusetts,48 Michigan,49 Minnesota,50 Mississippi,51 Nebraska,52 New Jersey,53 New Mexico,54 New York,55 North Dakota,56 Oregon,57 South Carolina,58 Virginia,59 and Washington60--and a senator in the Pennsylvania legislature has indicated that he intends to introduce the legislation.61
 
 UFADA has met with opposition from a coalition of privacy groups, e-mail service providers and social media companies. Opponents have put forward an alternative, the Privacy Expectations Afterlife and Choices Act (PEAC),62 which would provide access only to subscriber records and log files, but not to the contents of those records and files, unless the deceased account user had consented to release such contents before passing away. PEAC contains exceptions for requests directed to the wrong online account and preserving license agreements and rights under any provision of law (implicitly recognizing copyright and license rights). This bill has begun moving forward in Virginia and California.
+
+# External Reading:
+
+## Your Digital Afterlife
+* http://www.amazon.com/gp/product/0321732286/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0321732286&linkCode=as2&tag=thedigbey-20
+* My Quote on the Back Cover: “Death is the final frontier of cyberspace—and this book provides a road map to the key issues, problems and future prospects for bridging this ultimate transition with dignity, security and grace. - Daniel "Dazza" Greenwood, JD"
+* Our SXSW Panel Discussion on the Topic: http://www.thedigitalbeyond.com/2011/03/youre-dead-your-data-isnt-what-happens-now/
+
+## Thesis: Digital Dying in Personal Information Management
+* http://repositorio-aberto.up.pt/bitstream/10216/65334/1/000149867.pdf
+* Cache: 
