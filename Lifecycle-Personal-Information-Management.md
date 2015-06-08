@@ -5,9 +5,7 @@ Some of the key events of life have corresponding identity management and planni
 
 One aspect of this broader question that is raising urgent and important issues is the death of an online service account holder and the lack of clear or consistent practices and expectations around how to address that inevitability.  I’m very pleased to be collaborating with Evan Carrol and John Romano of the ground breaking blog The Digital Beyond.  These guys literally “wrote the book” on the topic of end-of-life issues with online identity and affairs, called Your Digital Afterlife.  It’s not only the best book on the subject because it’s still the first and only volume, it’s the best because it is a comprehensive, concise and high quality work.  I am honored to have the following remark imprinted on the back cover:
 
-Death is the final frontier of cyberspace—and this book provides a road map to the key issues, problems and future prospects for bridging this ultimate transition with dignity, security and grace.
-
-Dazza Greenwood
+> Death is the final frontier of cyberspace—and this book provides a road map to the key issues, problems and future prospects for bridging this ultimate transition with dignity, security and grace. - Dazza Greenwood
 
 Today, John and Even and I are collaborating on a new site to provide important information and resources for estate and end-of-life planning professionals and people with an interest in the subject. The site: Digital Estate Resource includes a wide range of perspectives and information, including legislation in several states directly addressing the transfer of online accounts to executors of estates and other relevant law, regulation and policy.
 
@@ -46,7 +44,6 @@ UFADA has met with opposition from a coalition of privacy groups, e-mail service
 
 ## Your Digital Afterlife
 * http://www.amazon.com/gp/product/0321732286/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0321732286&linkCode=as2&tag=thedigbey-20
-* My Quote on the Back Cover: “Death is the final frontier of cyberspace—and this book provides a road map to the key issues, problems and future prospects for bridging this ultimate transition with dignity, security and grace. - Daniel "Dazza" Greenwood, JD"
 * Our SXSW Panel Discussion on the Topic: http://www.thedigitalbeyond.com/2011/03/youre-dead-your-data-isnt-what-happens-now/
 
 ## Thesis: Digital Dying in Personal Information Management
