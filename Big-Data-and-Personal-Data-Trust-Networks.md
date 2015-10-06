@@ -1,4 +1,5 @@
-**Version 0.0.1, 2015-10-06**
+**Version 0.0.2, 2015-10-06**
+* Note: This rough initial draft is part of an upcoming creative commons book on "Computable Law" soon to be announced at MIT.edu/Law/book and published through http://ComputableLaw.org via GitHub.
 
 # The Role of Trust Marks and Trust Networks for Managing Re-Identification and Other Big Data Privacy Risks
 
