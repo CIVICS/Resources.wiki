@@ -14,12 +14,13 @@ An authoritative source at a stable URL for the Model Clauses is surprisingly di
 
 Simple, streamlined contracts require more standardized content and also functionality than the types of contracts lawyers usually write.  The expectation of standard functionality is widely accepted for many types of content on the web today, from menu items or buttons to sliders - the web is becoming clever combinations of standard sets of components.  Even the most basic standard web component thinking applied to the law would represent a profound shift forward.  
 
-Consider the following image of a standard "card" from Google's example web component library: 
+Consider the following image of a [standard "card"](http://www.google.com/design/spec/components/cards.html) from Google's example web component library: 
+
+<center>
+![screen shot 2015-10-15 at 3 20 09 am](https://cloud.githubusercontent.com/assets/2357755/10507505/e7106190-72ee-11e5-80db-c808369b62bb.png)
+</center>
 
 The above graphic represents widely adopted design patterns prevalent across the web, from desktops to phones and even on watches.  It is time for the law to catch up.  
-
-![screen shot 2015-10-15 at 3 20 09 am](https://cloud.githubusercontent.com/assets/2357755/10507505/e7106190-72ee-11e5-80db-c808369b62bb.png)
-[graphic from http://www.google.com/design/spec/components/cards.html] 
 
 CIVICS.com has been working with these EU Model Clauses for the past several months as part of a broader effort to express legal instruments as native web-based components, using the most most standard, simple and streamlined approaches currently available to support expected display and functionality.  In essence, that means:
 
