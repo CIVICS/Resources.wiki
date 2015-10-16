@@ -25,7 +25,7 @@ The above graphic represents widely adopted design patterns prevalent across the
 CIVICS.com has been working with these EU Model Clauses for the past several months as part of a broader effort to express legal instruments as native web-based components, using the most most standard, simple and streamlined approaches currently available to support expected display and functionality.  In essence, that means:
 
 (1) FRONT: HTML5, CSS and Javascript on the front-end, following specified and widely agreed design to ensure stable and expected display of legal content on any commonly used screen size, browser and device type.  
-(2) FRONT-MIDDLE: Tightly integrated with verifiable content in the browser and/or at the user's machine, and 
+(2) FRONT-MIDDLE: Tightly integrated with verifiable content in the browser and/or at the user's machine, and    
 (3) BACK-END: Equally agnostic to the backend applications, databases, platforms and infrastructure as it is to the front end browser make, model and version.  
 (4) FAR-BACK: Drawing from and updating authoritative sources of content accessible through standard URL's and REST endpoints anywhere on the open web.   
 
