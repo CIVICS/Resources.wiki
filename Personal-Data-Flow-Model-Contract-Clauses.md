@@ -1,6 +1,14 @@
-# EU Model Clauses:
+# Contracts Are the Mechanism to Enable Personal Data Ecologies
 
-## Authoritative Sources
+To shift general practices by offering much more efficient/effective methods of compliance with existing mandatory laws that also reflect the new deal on data.  New deal on data laws in the US are a patch work, but add up to cover the entire population several times over.  
+
+Most newsworthy today is the idea to use EU Model Clauses instead of the EU-US Safe Harbor but the new deal on data also undergirds FERPA, FCRA, FIPA, Federal Privacy Act, FCC/222, HIPAA and many other laws. With terms that are not auto-negotiated and contracts are not smart, the new deal on data can be established for next-generation research and society at large by based solely on compliance with legal requirements. The subset of common and strategic legal requirements to target are 1) the right to know how has your data and 2) the right to get a copy of your data.  Ideally, the overall economic advantage of user owned personal data will eventually become the primary driver of business adoption, but changing ownership is not assumed to be desirable initially.  
+
+
+
+## EU Model Clauses:
+
+### Authoritative Sources
 
 An authoritative source at a stable URL for the Model Clauses is surprisingly difficult to find.  Compliments of Tim Reiniger of FutureLaw, here are the URL’s for three Commission decisions along with the model clauses attached to each:
  
@@ -37,7 +45,7 @@ The following view, compliments of Jim Hazard of CommonAccord, outline some of t
 
 What follows are the Model Clauses that can substitute for the now invalid EU-US Safe Harbor: 
 
-# STANDARD CONTRACTUAL CLAUSES (PROCESSORS)
+## STANDARD CONTRACTUAL CLAUSES (PROCESSORS)
 
 For the purposes of Article 26(2) of Directive 95/46/EC for the transfer of personal data to processors established in third countries which do not ensure an adequate level of data protection
 
