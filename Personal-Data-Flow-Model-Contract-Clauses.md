@@ -22,23 +22,6 @@ An authoritative source at a stable URL for the Model Clauses is surprisingly di
 
 Simple, streamlined contracts require more standardized content and also functionality than the types of contracts lawyers usually write.  The expectation of standard functionality is widely accepted for many types of content on the web today, from menu items or buttons to sliders - the web is becoming clever combinations of standard sets of components.  Even the most basic standard web component thinking applied to the law would represent a profound shift forward.  
 
-Consider the following image of a [standard "card"](http://www.google.com/design/spec/components/cards.html) from Google's example web component library: 
-
-<center>
-![screen shot 2015-10-15 at 3 20 09 am](https://cloud.githubusercontent.com/assets/2357755/10507505/e7106190-72ee-11e5-80db-c808369b62bb.png)
-</center>
-
-The above graphic represents widely adopted design patterns prevalent across the web, from desktops to phones and even on watches.  It is time for the law to catch up.  
-
-CIVICS.com has been working with these EU Model Clauses for the past several months as part of a broader effort to express legal instruments as native web-based components, using the most most standard, simple and streamlined approaches currently available to support expected display and functionality.  In essence, that means:
-
-(1) FRONT: HTML5, CSS and Javascript on the front-end, following specified and widely agreed design to ensure stable and expected display of legal content on any commonly used screen size, browser and device type.  
-(2) FRONT-MIDDLE: Tightly integrated with verifiable content in the browser and/or at the user's machine, and    
-(3) BACK-END: Equally agnostic to the backend applications, databases, platforms and infrastructure as it is to the front end browser make, model and version.  
-(4) FAR-BACK: Drawing from and updating authoritative sources of content accessible through standard URL's and REST endpoints anywhere on the open web.   
-
-The entire world currently is seen through the lense of back-end providers when it comes to working with legal instruments today.  Using a Legal Components approach, any provider that can outperform a browser going out to fetch the content directly from the authoritative source(s) or can add valuable features to the data, processes or decision making could be contenders for the Back-End.  A business reason, such as the desire high speed, could lead to choosing an Akamai powered service, a legal reason, such as the need for data access limitation, might lead to choosing your own lawyer's law office service or your own physician's hospital affiliated service, and a technical reason such as the desire for next generation features, could lead to choosing a company that supports OpenID Connect or UMA.   
-
 The following view, compliments of Jim Hazard of CommonAccord, outline some of the opportunities available to parties that understand and choose to encapsulate legal terms as reusable content objects: 
 
 > Contract is a very widely recognized principle of legal validity and basis for enforcement.  By formatting legal rules as contract provisions, the dynamic of open source codification and peer-based adoption can be extended to the legal domain.  All forms of legal text collaboration legislation, regulation, forms, and individual documents can become integrated, leveraging one another.  An example is the agreement between Acme UK and Acme Inc. under the EU Model Clauses.  It is based on the EU form, integrates identity and deal points information, and allows customization by the parties.  It also references a set of technical and legal standards which can be created and maintained by an organization or working group such as the Kantara Initiative.  In the example, the European regulators, the Kantara working group and the parties themselves all contribute to the document in a traceable manner.  The parties are in control of the actual text, get the benefit of the collective knowledge of Kantara, and can demonstrate compliance to the regulators.  In addition to these collaboration benefits, handling text like software code makes legal arrangements consistent and searchable. For instance, the [different language versions of the Model Clauses(https://github.com/CommonAccord/Cmacc-Org/search?utf8=%E2%9C%93&q=Wx/eu/europa/eur-lex/OJ-L-2010-039-0005-0018--Common/Form/Clauses_Outline_v0.md) and all of the [agreements to which Acme Inc. is a party](https://github.com/CommonAccord/Cmacc-Org/search?utf8=%E2%9C%93&q=U/id/acme_incorporated) can be listed by doing a text search.
